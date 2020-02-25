@@ -1,0 +1,1 @@
+Upon placing your spawn, your first creep should be created soon after. This creep should immediately begin harvesting energy, and use it to refill the spawner.
