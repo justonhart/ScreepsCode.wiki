@@ -9,8 +9,9 @@ Upon claiming a room, the roomManager module finds each energy source in the roo
 
 Upon filling up its store with energy, the creep will release the mining position back to the room. That is, it will push the position back to room memory, and remove the position from its own. It will then continue to work on whatever task it is supposed to be doing.
 
-### Creeps
+### Creep types
+There are currently four primary types of creeps that should spawn in Harvester mode. Each serves a unique function, but they can temporarily serve other roles or permanently change types if their specified function is not needed.
 
-
+#### Harvester
 
 ## Distributor mode (Storage)
