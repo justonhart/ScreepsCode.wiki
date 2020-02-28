@@ -56,6 +56,6 @@ The mineral mine does exactly what it sounds like it should. It will only spawn 
 
 #### Manager
 This creep sits between the room's storage, nuker, terminal, and receiving link to manage their contents. Its responsibilities include:
-*Taking energy out of the link to store in storage
-*Managing terminal contents, and
-*Filling the nuker 
+* Taking energy out of the link to store in storage
+* Managing terminal contents, and
+* Filling the nuker 
