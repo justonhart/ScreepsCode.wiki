@@ -37,8 +37,7 @@ This operation mode changes dramatically the process of energy gathering and dis
 This operation mode is designed to be operated in for the room's lifespan. Thus, there will be several more types of creeps defined here, along with a few familiar ones.
 
 #### Distributor
-The distributor's job is to take energy from the room storage and distribute it to structures that need energy: spawners, extensions, towers, and nukers. 
-
+The distributor's job is to take energy from the room storage and distribute it to structures that need energy: spawners, extensions, and towers.
 #### Miner
 The miner is the designated energy producer for the room. It is exactly the correct size to gather all energy from each source refresh cycle without wasting any time or missing any energy. Thus, each room will only need as many miners as it has sources. 
 
@@ -50,4 +49,13 @@ The miners do not have any CARRY parts on them. Whenever they mine, the energy c
 The transporter's job is to gather resources produced by miners and dropped by destroyed creeps. It will first check for loose resources or non-empty tombstones in the room. If some exist, the transporter will take those resources and place them in the room storage. Otherwise, it will travel to the fullest room container and take its resources to storage.
 
 #### Builder/Mason/Upgrader
-All of these creeps are present in distributor mode. They perform the same task as they did in harvester mode, but instead of gathering energy themselves, it is instead taken from room storage. The energy gathering behavior is defined in the creep prototype, so these creeps actually run the exact same code that they did harvester mode.
+All of these creeps are present in distributor mode. They perform the same task as they did in harvester mode, but instead of gathering energy themselves, it is instead taken from room storage. The energy gathering behavior is defined in the creep prototype, so these creeps actually run the exact same code as they did in harvester mode.
+
+#### Mineral Miner
+The mineral mine does exactly what it sounds like it should. It will only spawn when the room has a mineral extractor and the mineral source isn't depleted. It operates similarly to the miners.
+
+#### Manager
+This creep sits between the room's storage, nuker, terminal, and receiving link to manage their contents. Its responsibilities include:
+*Taking energy out of the link to store in storage
+*Managing terminal contents, and
+*Filling the nuker 
