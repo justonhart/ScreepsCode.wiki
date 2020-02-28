@@ -27,4 +27,11 @@ This is the creep that focuses on walls and ramparts. Its highest priority for w
 #### Maintenance
 This creep takes care of repairing non-defensive structures. This responsibility is also held by towers, but until the room has a tower, these creeps will spawn.
 
+### Progressing to next operating mode
+Once you construct a storage structure, the harvesters will store their energy in it instead of using it to upgrade the room controller. Whenever the storage structure has at least 10,000 energy in it and the spawner has a maximum capacity of at least 750 energy to work with, the roomManager module will promote the room to mode 2, Distributor mode.
+
 ## Distributor mode (Storage)
+This operation mode changes dramatically the process of energy gathering and distributing in the room. From this point, all energy used for spawning and work should be taken from the room storage, with mining handled by specialized creeps.
+
+### Creeps
+#### Distributor
