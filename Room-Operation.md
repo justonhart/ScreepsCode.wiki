@@ -31,7 +31,7 @@ This creep takes care of repairing non-defensive structures. This responsibility
 Once you construct a storage structure, the harvesters will store their energy in it instead of using it to upgrade the room controller. Whenever the storage structure has at least 10,000 energy in it and the spawner has a maximum capacity of at least 750 energy to work with, the roomManager module will promote the room to mode 2, Distributor mode.
 
 ## Distributor mode (Storage)
-This operation mode changes dramatically the process of energy gathering and distributing in the room. From this point, all energy used for spawning and work should be taken from the room storage, with mining, resource distribution, and resource transportation handled by specialized creeps.
+This operation mode changes dramatically the process of energy gathering and distribution in the room. From this point on, all energy used for spawning and work should be taken from the room storage, with mining, resource distribution, and resource transportation handled by specialized creeps.
 
 ### Creep types
 This operation mode is designed to be operated in for the room's lifespan. Thus, there will be several more types of creeps defined here, along with a few familiar ones.
