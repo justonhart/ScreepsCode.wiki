@@ -10,8 +10,21 @@ Upon claiming a room, the roomManager module finds each energy source in the roo
 Upon filling up its store with energy, the creep will release the mining position back to the room. That is, it will push the position back to room memory, and remove the position from its own. It will then continue to work on whatever task it is supposed to be doing.
 
 ### Creep types
-There are currently four primary types of creeps that should spawn in Harvester mode. Each serves a unique function, but they can temporarily serve other roles or permanently change types if their specified function is not needed.
+There are currently five primary types of creeps that should spawn in Harvester mode. Each serves a unique function, but they can temporarily serve other roles or have their type changed if their specified function is not needed.
 
 #### Harvester
+This is the type of the very first creep that is spawned. Its primary function is to gather energy to refill structures that need energy: spawners, extensions, and towers. Upon spawning, it will gather energy, and upon filling up, it will find the closest structure that needs to be refilled and deliver the energy to it. Should there be no structures that need a refill, it will instead use the energy it has to upgrade the room controller. There will be more of these creeps than of any other type in your room. If for whatever reason, the spawning algorithm decides that another harvester is need and there isn't enough energy to spawn one, it will convert some other type of creep to harvester.
+
+#### Upgrader
+This type of creep does exactly what it sounds like: it focuses on solely upgrading the room controller. There will only be one of these early on to avoid starving your essential structures of energy.
+
+#### Builder
+This creep will spawn if there are non-wall/non-rampart construction sites in your room (walls/ramparts will be the focus of the next creep). It will work on the oldest of those construction sites.
+
+#### Mason
+This is the creep that focuses on walls and ramparts. Its highest priority for work is construction sites. Once there are no more construction sites, it will work on improving the defensive structure with the least hitpoints in the room. These creeps be spawned until all of the defensive structures in the room are up to the number of hitpoints defined for the room level. This definition is located in the room prototype file.
+
+#### Maintenance
+This creep takes care of repairing non-defensive structures. This responsibility is also held by towers, but until the room has a tower, these creeps will spawn.
 
 ## Distributor mode (Storage)
