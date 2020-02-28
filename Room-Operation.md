@@ -38,6 +38,7 @@ This operation mode is designed to be operated in for the room's lifespan. Thus,
 
 #### Distributor
 The distributor's job is to take energy from the room storage and distribute it to structures that need energy: spawners, extensions, and towers.
+
 #### Miner
 The miner is the designated energy producer for the room. It is exactly the correct size to gather all energy from each source refresh cycle without wasting any time or missing any energy. Thus, each room will only need as many miners as it has sources. 
 
@@ -50,6 +51,7 @@ The transporter's job is to gather resources produced by miners and dropped by d
 
 #### Builder/Mason/Upgrader
 All of these creeps are present in distributor mode. They perform the same task as they did in harvester mode, but instead of gathering energy themselves, they instead take it from room storage. The energy gathering behavior is defined in the creep prototype, so these creeps actually run the exact same code as they did in harvester mode.
+**Note:** There are scaling caps on the number of each of these that a room can have. See the population code for more definition.
 
 #### Mineral Miner
 The mineral miner does exactly what it sounds like it should. It will only spawn when the room has a mineral extractor and the mineral source isn't depleted. It operates similarly to the miners.
@@ -61,3 +63,5 @@ This creep sits between the room's storage, nuker, terminal, and receiving link 
 * Filling the nuker 
 
 **Notes:** The position that this creep sits is currently between the link and the storage. It's a sloppy implementation, but it got the job done at the time. I need to come up with a better implementation, because not all rooms necessarily will need a link. 
+
+## Remote Mining
