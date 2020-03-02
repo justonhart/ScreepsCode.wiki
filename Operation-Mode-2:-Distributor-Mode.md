@@ -1,4 +1,3 @@
-## Distributor mode (Storage)
 This operation mode changes dramatically the process of energy gathering and distribution in the room. From this point on, all energy used for spawning and work should be taken from the room storage, with mining, resource distribution, and resource transportation handled by specialized creeps.
 
 ### Creep types
