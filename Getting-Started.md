@@ -1,5 +1,5 @@
 Upon placing your spawn, your first creep should be created soon after. This creep should immediately begin harvesting energy, and use it to refill the spawner. If the spawner is full, he will use energy he has to upgrade the room controller. If left unattended, the code should be able to maintain a surplus of energy and slowly upgrade the controller.
 
-Once controller level 2 is reached, you will have the ability to place construction sites for extensions. Upon placing any construction sites, the spawner will begin spawning builder creeps to complete those jobs. The early gameplay doesn't get much more complicated than placing construction sites and waiting. There are a couple more types of creeps that can spawn in the early gameplay; I'll get into more details in an "Early Game Spawning Mechanics" section.
+Once controller level 2 is reached, you will have the ability to place construction sites for extensions. Upon placing any construction sites, the spawner will begin spawning builder creeps to complete those jobs. The early gameplay doesn't get much more complicated than placing construction sites and waiting.
 
 My code currently does not have any means of automatically placing construction sites, so player interaction is very necessary for room growth.
