@@ -63,8 +63,3 @@ This creep sits between the room's storage, nuker, terminal, and receiving link 
 * Filling the nuker 
 
 **Notes:** The position that this creep sits is currently between the link and the storage. It's a sloppy implementation, but it got the job done at the time. I need to come up with a better implementation, because not all rooms necessarily will need a link. 
-
-## Remote Mining
-Normally, a room should operate at a surplus running off of the two local energy sources. However, if we increase the energy production, the spawning code should begin to spawn more upgraders, increasing the rate at which the room controller levels. To do this, we will mine energy in adjacent rooms
-
-Currently, this process is not automated. For any remote mining to begin, you will have to decide yourself which sources in nearby rooms are idea to mine. Once you've chosen one, drop a flag on it name "addSource/XXXXXX" where XXXXXX represents the name of your room that you want to mine this source. The flag should disappear, and the room will begin spawning the remote miner.   
