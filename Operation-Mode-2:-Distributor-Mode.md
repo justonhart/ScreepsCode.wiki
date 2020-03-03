@@ -1,5 +1,6 @@
 This operation mode changes dramatically the process of energy gathering and distribution in the room. From this point on, all energy used for spawning and work should be taken from the room storage, with mining, resource distribution, and resource transportation handled by specialized creeps.
 
+In addition, this is the operation mode that contains code for the later structures. Currently, only terminals have been written for, and they aren't entirely robust yet. More work needs to be put into them for a good resource distribution system. Labs, Factories, Power Spawners, and Observers still need to be written in.
 ### Creep types
 This operation mode is designed to be operated in for the room's lifespan. Thus, there will be several more types of creeps defined here, along with a few familiar ones.
 
