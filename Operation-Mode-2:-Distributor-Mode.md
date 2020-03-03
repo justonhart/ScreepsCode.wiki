@@ -34,4 +34,3 @@ This creep sits between the room's storage, nuker, terminal, and receiving link 
 **Notes:** The position that this creep sits is currently between the link and the storage. It's a sloppy implementation, but it got the job done at the time. I need to come up with a better implementation, because not all rooms necessarily will need a link. Perhaps just saving a manager location in the form of a string will work. 
 
 ## Structures
-test
