@@ -1,11 +1,12 @@
 This operation mode changes dramatically the process of energy gathering and distribution in the room. From this point on, all energy used for spawning and work should be taken from the room storage, with mining, resource distribution, and resource transportation handled by specialized creeps.
 
 In addition, this is the operation mode that contains code for the later structures. Currently, only terminals have been written for, and they aren't entirely robust yet. More work needs to be put into them for a good resource distribution system. Labs, Factories, Power Spawners, and Observers still need to be written in.
-### Creep types
-This operation mode is designed to be operated in for the room's lifespan. Thus, there will be several more types of creeps defined here, along with a few familiar ones.
+
+## Creep types
+This operation mode supports more powerful functions. There are several more types of creeps defined here, along with a few familiar ones.
 
 #### Distributor
-The distributor's job is to take energy from the room storage and distribute it to structures that need energy: spawners, extensions, and towers.
+The distributor's job is to take energy from the room storage and distribute it to structures that need energy: spawners, extensions, and towers. If nothing needs energy, it will pick up loose energy in the room or gather from miners.
 
 #### Miner
 The miner is the designated energy producer for the room. It is exactly the correct size to gather all energy from each source refresh cycle without wasting any time or missing any energy. Thus, each room will only need as many miners as it has sources. 
@@ -30,4 +31,7 @@ This creep sits between the room's storage, nuker, terminal, and receiving link 
 * Managing terminal contents, and
 * Filling the nuker 
 
-**Notes:** The position that this creep sits is currently between the link and the storage. It's a sloppy implementation, but it got the job done at the time. I need to come up with a better implementation, because not all rooms necessarily will need a link. 
+**Notes:** The position that this creep sits is currently between the link and the storage. It's a sloppy implementation, but it got the job done at the time. I need to come up with a better implementation, because not all rooms necessarily will need a link. Perhaps just saving a manager location in the form of a string will work. 
+
+## Structures
+test
